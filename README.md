@@ -1,11 +1,14 @@
-# Platformă — design premium
+# Platformă — design premium + PWA
 
-Homepage dark-blue responsive, logo SVG original, ilustrații SVG, navigare mobilă, categorii și pagini separate, manifest PWA și service worker.
-
-Pagini: Scripturi, Anunțuri, Voturi, Recenzii, Categorii, Căutare, Cont, Contact, Confidențialitate și Administrator.
+## Ce conține
+- Homepage premium dark-blue cu artă originală Minecraft-inspired generată special pentru proiect.
+- Logo SVG propriu, ușor de înlocuit.
+- Pagini separate: Scripturi, Anunțuri, Voturi, Recenzii, Contact, Cont, Categorii, Căutare și Admin.
+- Design responsive desktop/mobil, navigație de jos pe telefon și meniu mobil.
+- Manifest și service worker pentru instalare PWA și shell offline.
 
 ## Publicare
-GitHub Pages: Settings → Pages → Deploy from a branch → main → /(root).
+Încarcă toate fișierele în rădăcina repository-ului GitHub Pages și activează Pages pe branch-ul main / root.
 
 ## Funcții încă neconectate
-Google/Discord OAuth, baza de date, încărcarea media, moderarea utilizatorilor, notificările push, Turnstile și administrarea reală necesită backend securizat. Nu publica secrete OAuth sau chei private în acest repository.
+Google OAuth, Discord OAuth2, stocarea persistentă, încărcarea media, moderarea conturilor, ștergerea conturilor, voturile antifraudă, notificările push, Turnstile și administrarea reală necesită backend securizat. Butoanele de autentificare și admin sunt intenționat dezactivate până la configurare. Nu pune secrete OAuth sau chei private în codul public.

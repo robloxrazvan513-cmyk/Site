@@ -1,1 +1,1 @@
-{"name":"Platformă Comunitate","short_name":"Platformă","start_url":"./index.html","display":"standalone","background_color":"#070d1b","theme_color":"#070d1b","icons":[{"src":"assets/logo.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
+{"name": "Platformă Comunitate", "short_name": "Platformă", "start_url": "./index.html", "display": "standalone", "background_color": "#070d1b", "theme_color": "#070d1b", "icons": [{"src": "assets/logo.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}]}

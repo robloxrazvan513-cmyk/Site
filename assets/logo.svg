@@ -1,1 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><defs><linearGradient id="a" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#6ce8ff"/><stop offset=".48" stop-color="#4388ff"/><stop offset="1" stop-color="#8b6cff"/></linearGradient><filter id="g"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><rect x="5" y="5" width="110" height="110" rx="32" fill="#0b1530"/><path d="M60 14 99 37v46L60 106 21 83V37z" fill="#142b59" stroke="url(#a)" stroke-width="3"/><path d="M60 28 87 44v32L60 92 33 76V44z" fill="none" stroke="#62dfff" stroke-width="2" opacity=".8"/><path d="M60 38 79 49v22L60 82 41 71V49z" fill="url(#a)" filter="url(#g)"/><path d="m49 60 8 8 16-18" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="91" cy="27" r="4" fill="#a6eaff"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+<defs><linearGradient id="a" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8cecff"/><stop offset=".48" stop-color="#287dff"/><stop offset="1" stop-color="#8a5cff"/></linearGradient><filter id="g"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect x="4" y="4" width="92" height="92" rx="27" fill="#081329" stroke="#1b4e9b" stroke-width="2"/>
+<path d="M50 12 82 30v38L50 88 18 68V30z" fill="#0e2349" stroke="url(#a)" stroke-width="4" stroke-linejoin="round"/>
+<path d="m50 24 20 12v25L50 74 30 61V36z" fill="url(#a)" filter="url(#g)"/>
+<path d="m38 49 9 9 17-20" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
