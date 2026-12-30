@@ -12,3 +12,10 @@
 
 ## Funcții încă neconectate
 Google OAuth, Discord OAuth2, stocarea persistentă, încărcarea media, moderarea conturilor, ștergerea conturilor, voturile antifraudă, notificările push, Turnstile și administrarea reală necesită backend securizat. Butoanele de autentificare și admin sunt intenționat dezactivate până la configurare. Nu pune secrete OAuth sau chei private în codul public.
+
+
+## Intră în direct și cont Google
+Totul se completează în `js/contact-config.js`: `linkDiscord`, `linkZoom`, `googleClientId`.
+
+Client ID: console.cloud.google.com → proiect nou → Google Auth Platform (ecranul de consimțământ) → Clients → Create client → Web application → Authorized JavaScript origins: `https://robloxrazvan513-cmyk.github.io`
+Conectarea afișează doar numele și poza. Nu protejează pagini și nu dă drepturi de administrator.

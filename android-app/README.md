@@ -1,7 +1,7 @@
 # Comunitate Premium — Android
 
 Aplicație Android nativă de tip WebView pentru site-ul:
-https://throbbing-grass-8621.razvannb2.workers.dev/
+https://robloxrazvan513-cmyk.github.io/Site/
 
 ## Construire APK
 1. Deschide folderul `android-app` în Android Studio.

@@ -16,7 +16,7 @@ import androidx.activity.OnBackPressedCallback
 class MainActivity : ComponentActivity() {
     private lateinit var webView: WebView
     private var uploadCallback: ValueCallback<Array<Uri>>? = null
-    private val siteUrl = "https://throbbing-grass-8621.razvannb2.workers.dev/"
+    private val siteUrl = "https://robloxrazvan513-cmyk.github.io/Site/"
 
     @SuppressLint("SetJavaScriptEnabled")
     override fun onCreate(savedInstanceState: Bundle?) {
