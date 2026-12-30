@@ -21,3 +21,23 @@ body.dark{--bg:#0e1422;--surface:#172033;--ink:#edf2ff;--muted:#a0aec5;--line:#2
 @media(max-width:760px){.hero{background-image:linear-gradient(180deg,rgba(7,16,32,.9),rgba(7,16,32,.88)),url('../assets/hero-art.svg');background-position:62% center}.hero-art{min-height:180px;background-position:66% 52%;mask-image:linear-gradient(180deg,#000 0%,#000 80%,transparent 100%);margin-top:5px}.hero h1{letter-spacing:-2px}.hero p{font-size:14px}.hero-actions .btn{width:100%;justify-content:space-between}.quick-card{min-height:72px}.quick-card strong{display:none}}
 
 .feature-visual.visual-blue{background-image:url('../assets/news-art.svg');background-size:cover;background-position:center}.feature-visual.visual-violet{background-image:url('../assets/scripts-art.svg');background-size:cover;background-position:center}.feature-visual.visual-blue:before,.feature-visual.visual-violet:before{display:none}
+
+
+/* Premium midnight-blue visual pass */
+:root{--bg:#070d1b;--surface:#0d1830;--ink:#f3f7ff;--muted:#9baaca;--line:#1d3764}
+body{background:radial-gradient(ellipse at 75% 15%,#132b5a 0,transparent 35%),var(--bg);color:var(--ink)}
+.topbar{background:#071022ed;border-bottom:1px solid #1a3562;backdrop-filter:blur(18px)}
+.brand img{filter:drop-shadow(0 0 14px #287dff88)}
+.hero{background:linear-gradient(90deg,#050b18 0%,#07142beF 42%,#07142b77 100%),url('../assets/hero-art.svg') center/cover no-repeat;min-height:640px}
+.hero h1 em{color:#4cbcff;text-shadow:0 0 35px #167dff66}
+.btn.primary{background:linear-gradient(120deg,#1674ff,#2762e7);border:1px solid #55a9ff;box-shadow:0 8px 30px #1477ff55}
+.quick-card,.feature-card,.hero-panel{background:linear-gradient(145deg,#10264a,#0a1429);border:1px solid #214477;box-shadow:0 18px 55px #0005}
+.quick-card:hover,.feature-card:hover{border-color:#39b8ff;transform:translateY(-3px)}
+.section h2,.cta-strip h2{color:#f3f7ff}
+.feature-visual{background:radial-gradient(circle,#2864b5,#0b1933 70%)}
+.cta-strip{background:radial-gradient(ellipse at 85%,#164e9b,#0b1933 65%);border:1px solid #2461a4;border-radius:20px}
+footer{border-color:#142b4f;color:#8296bd}
+.mobile-nav{background:#071225f5;border-top:1px solid #24416e;backdrop-filter:blur(16px)}
+.mobile-nav a.active{color:#54c7ff}
+.page-wrap,.form-card,.admin-card,.empty-state{color:var(--ink)}
+@media(max-width:600px){.hero{min-height:670px;background-position:60% center}.hero h1{font-size:clamp(42px,12vw,52px)}}
