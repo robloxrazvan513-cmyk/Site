@@ -1,0 +1,47 @@
+name: Import premium website package
+on:
+  push:
+    paths:
+      - ".github/workflows/import-premium.yml"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  import-package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Extract and install the ZIP package
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -s site-premium-pachet.zip
+          mkdir -p /tmp/site-package
+          python3 - <<'PY'
+          import zipfile
+          z = zipfile.ZipFile("site-premium-pachet.zip")
+          bad = z.testzip()
+          if bad:
+              raise SystemExit(f"Archive is damaged: {bad}")
+          names = z.namelist()
+          print("Files in package:", len(names))
+          for n in names[:100]:
+              print(n)
+          z.extractall("/tmp/site-package")
+          PY
+          SOURCE="/tmp/site-package/site-premium"
+          test -d "$SOURCE"
+          rsync -a --delete --exclude='.git' --exclude='.github' --exclude='site-premium-pachet.zip' "$SOURCE/" ./
+      - name: Commit imported package
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Package contents are already installed."
+          else
+            git commit -m "Import complete site-premium-pachet ZIP package"
+            git push
+          fi
